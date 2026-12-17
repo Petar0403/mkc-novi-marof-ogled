@@ -1159,3 +1159,10 @@ body{background:var(--paper)}
  .site-header .brand{gap:9px;}
  .site-header .town{padding-left:9px;}
 }
+
+/* 0.5.7 — mobilni obris: polovica debljine, nepromijenjena animacija. */
+@media screen and (max-width:720px) {
+ .film-outline .outline-rest {stroke-width:1.05;}
+ .film-outline .outline-draw {stroke-width:1.45;}
+ .film-outline .outline-spark {stroke-width:1.9;}
+}
