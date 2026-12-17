@@ -554,7 +554,7 @@ html{scroll-padding-top:0}
 @media(max-width:375px){.slot-grid{grid-template-columns:1fr}}
 @media(min-width:721px) and (max-width:850px){.night-actions{gap:10px}.night-actions>*{font-size:.875rem}.sun-btn{padding:12px 14px}}
 
-/* MKCZ 0.3.0 — Centar koji se budi. Odvojeni koncept za odobrenje. */
+/* MKCZM 0.3.0 — Centar koji se budi. Odvojeni koncept za odobrenje. */
 :root {
  --ink:#171815; --paper:#f4f3eb; --sun:#f5d547; --lime:#f5d547;
  --orange:#f5d547; --orange-ink:#785719; --muted:#52544e; --line:#cfcec3;
@@ -564,7 +564,7 @@ body {font-family:Arial,Helvetica,sans-serif;}
 .site-header,.night {--white:#f6f5ed;color:var(--white);}
 .site-header {height:92px;gap:26px}
 body:has(.night) .site-header {background:linear-gradient(180deg,#121310f5,#12131000)}
-.cinema-wordmark {font-size:clamp(2rem,3vw,3rem);font-weight:900;line-height:.95;letter-spacing:-.115em;padding-right:.12em;white-space:nowrap;display:inline-block;}
+.cinema-wordmark {font-size:clamp(1.9rem,2.7vw,2.7rem);font-weight:900;line-height:.95;letter-spacing:-.115em;padding-right:.12em;white-space:nowrap;display:inline-block;}
 .cinema-wordmark>span {color:var(--sun);}
 .town {font-size:.77rem;line-height:1.04;font-weight:600;letter-spacing:0;border-left:1px solid #ffffff50;padding-left:13px;}
 .site-header nav {gap:clamp(16px,2.4vw,36px);font-size:.925rem;font-weight:500;white-space:nowrap}
@@ -1150,4 +1150,12 @@ body{background:var(--paper)}
  .night-sky {aspect-ratio:3/2;min-height:0;}
  .film-frame {--photo-x:50%;--photo-y:50%;}
  .night-sky:after {background:linear-gradient(180deg,#121310 0%,transparent 12%,transparent 88%,#121310 100%);}
+}
+
+/* 0.5.6 — dulja radna oznaka i čitljiv naslov na uskim zaslonima. */
+@media (max-width:480px){
+ .site-header{gap:12px;}
+ .cinema-wordmark{font-size:clamp(1.7rem,7.5vw,2rem);}
+ .site-header .brand{gap:9px;}
+ .site-header .town{padding-left:9px;}
 }
